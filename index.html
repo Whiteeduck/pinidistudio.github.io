@@ -98,6 +98,7 @@ h2::after{content:"";flex:1;height:3px;border-radius:3px;background:linear-gradi
 .g4{--g:linear-gradient(135deg,#f7971e,#ff3d00);--glow:#ff6a00}
 .g6{--g:linear-gradient(135deg,#5b2009,#b95516 65%,#ffb844);--glow:#ffb844}
 .g7{--g:linear-gradient(135deg,#4bc9e0,#185d88 65%,#17284d);--glow:#4bc9e0}
+.g8{--g:linear-gradient(135deg,#1a1446,#5a2fc2 60%,#ff8fd0);--glow:#a06bff}
 
 .lang{position:fixed;top:14px;right:14px;z-index:10;display:flex;gap:4px;padding:4px;border-radius:99px;background:#ffffff14;border:2px solid #ffffff22;backdrop-filter:blur(10px)}
 .lang button{font:800 .85rem Nunito,sans-serif;color:var(--muted);background:none;border:0;padding:6px 12px;border-radius:99px;cursor:pointer;transition:.15s}
@@ -128,6 +129,9 @@ footer img{width:46px;vertical-align:middle;margin-right:8px}
   <section class="games">
     <a class="card g7" href="https://playgama.com/game/ot3gy4qcwqpwq3" target="_blank" rel="noopener">
       <span class="emo">🛷</span><h3>Sledge!</h3><p data-i="g7"></p><p class="desc" data-i="d7"></p><span class="play" data-i="play"></span>
+    </a>
+    <a class="card g8" href="https://playgama.ai/play/s2nffkre5xgtb7" target="_blank" rel="noopener">
+      <span class="emo">🎣</span><h3>Cast Into Space</h3><p data-i="g8"></p><p class="desc" data-i="d8"></p><span class="play" data-i="play"></span>
     </a>
     <a class="card g1" href="https://playgama.com/game/drink-the-ocean" target="_blank" rel="noopener">
       <span class="emo">🌊</span><h3>Drink the Ocean</h3><p data-i="g1"></p><p class="desc" data-i="d1"></p><span class="play" data-i="play"></span>
@@ -181,12 +185,14 @@ const T={
 ru:{tag:'Делаем игры с друзьями. <b>Играй прямо в браузере</b> — без скачивания!',games:'🎮 Наши игры',links:'🔗 Мы в сети',
  g1:'Выпей весь океан!',g2:'Тихо. Не шуми.',g3:'Убери за призраками',g4:'Выходи в море с командой',d1:'Пей море через соломинку, качай живот и открой затонувший город.',d2:'Хоррор-шопинг: прокрадись по тёмному супермаркету мимо слепого монстра, который слышит всё.',d3:'Кооп-уборка домов с привидениями на 1–4 игроков. Только не зли призрака.',g5:'Спили целую гору',d5:'Уютный зимний симулятор: спиливай гору пилкой для ногтей, продавай пыль и открой лёд, гранит и кристаллы.',d4:'Кооп про пиратов: плыви, стреляй из пушек, победи капитана Железную Бороду и найди клад.',play:'Играть ▶',soon:'скоро',allgames:'все наши игры',
  g6:'Запусти манекен с башни',d6:'Ломай кости манекену, зарабатывай на новые этажи и запускай его ещё выше.',
+ g8:'Рыбалка в открытом космосе',d8:'Закинь крючок мимо Луны до самой чёрной дыры и вытащи что угодно: от ржавой банки до космического кита.',
  g7:'Мчись с горы на санках',d7:'Объезжай деревья, перепрыгивай овраги и собирай подарки, чтобы открыть новые санки.',
  made:'сделано с любовью и коробками 📦',mq:['Pinidi Studio','Играй бесплатно','Новые игры скоро','Подписывайся'],
  title:'Pinidi Studio — игры от друзей',ph:['Мяу! :3','Не тыкай, я коробка!','Играй в наши игры!','Подпишись на ютуб 📦','Pinidi forever ✨']},
 en:{tag:'We make games with friends. <b>Play right in your browser</b> — no download!',games:'🎮 Our games',links:'🔗 Find us online',
  g1:'Drink the whole ocean!',g2:'Quiet. Don\'t make a sound.',g3:'Clean up after the ghosts',g4:'Sail out with your crew',d1:'Sip the sea through a straw, upgrade your belly and uncover a sunken city.',d2:'Horror shopping: sneak through a dark supermarket past a blind creature that hears everything.',d3:'Co-op cleaning of haunted houses for 1–4 players. Just don\'t anger the ghost.',g5:'File down a whole mountain',d5:'A cozy winter simulator: shave a mountain with a nail file, sell the dust and dig through ice, granite and crystals.',d4:'Co-op pirate adventure: sail, fire the cannons, beat Captain Ironbeard and dig up the treasure.',play:'Play ▶',soon:'soon',allgames:'all our games',
  g6:'Launch a crash-test dummy',d6:'Break the dummy’s bones, earn cash for more floors and launch it from even higher up.',
+ g8:'Go fishing in outer space',d8:'Cast your hook past the Moon to the edge of a black hole and reel in anything from a rusty can to a space whale.',
  g7:'Race downhill on a sled',d7:'Dodge trees, jump over ravines and collect gifts to unlock new sleds.',
  made:'made with love and boxes 📦',mq:['Pinidi Studio','Play for free','New games soon','Subscribe'],
  title:'Pinidi Studio — games by friends',ph:['Meow! :3','Stop poking, I\'m a box!','Play our games!','Subscribe on YouTube 📦','Pinidi forever ✨']}};
